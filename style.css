@@ -451,6 +451,10 @@ section.lst{padding:28px 0 90px}
 .pod-sponsor{background:#fff;border:1px solid var(--line);padding:28px}
 .pod-sponsor h3{font-size:26px;margin-bottom:8px}
 .pod-sponsor p{color:var(--muted);margin:0 0 14px}
+.pod-eps{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:32px;margin-top:8px}
+.pod-ep .pod-video{margin-top:0}
+.pod-ep h3{font-size:22px;margin:18px 0 8px}
+.pod-ep p{color:var(--muted);margin:0 0 12px}
 .pod-band{background:var(--ink);color:#fff}
 .pod-band h2{color:#fff}
 .pod-band .sub{color:#cfd2d6}

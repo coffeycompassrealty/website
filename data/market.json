@@ -1,0 +1,82 @@
+{
+ "_note": "p26/s26/d26 = this year Jan-through-month; p25/s25/d25 = same months prior year; pl = avg % of list price this year. Field names stay p26/p25 every year.",
+ "year": 2026,
+ "through_month": "November",
+ "updated": "December 2, 2026",
+ "updated_iso": "2026-12-02",
+ "data_updated": "12/1/2026",
+ "towns": {
+  "plainfield": {
+   "name": "Plainfield",
+   "county": "Hendricks County",
+   "p26": 349900,
+   "p25": 350000,
+   "s26": 516,
+   "s25": 550,
+   "d26": 27,
+   "d25": 20,
+   "pl": 98.5,
+   "area": "hendricks-county.html"
+  },
+  "greenwood": {
+   "name": "Greenwood",
+   "county": "Johnson County",
+   "p26": 335000,
+   "p25": 340000,
+   "s26": 1241,
+   "s25": 1339,
+   "d26": 21,
+   "d25": 17,
+   "pl": 98.0,
+   "area": "greenwood.html"
+  },
+  "mooresville": {
+   "name": "Mooresville",
+   "county": "Morgan County",
+   "p26": 315000,
+   "p25": 290000,
+   "s26": 233,
+   "s25": 262,
+   "d26": 17,
+   "d25": 17,
+   "pl": 98.3,
+   "area": "mooresville.html"
+  },
+  "monrovia": {
+   "name": "Monrovia",
+   "county": "Morgan County",
+   "p26": 308450,
+   "p25": 318500,
+   "s26": 80,
+   "s25": 100,
+   "d26": 27,
+   "d25": 27.5,
+   "pl": 98.6,
+   "area": "areas.html"
+  },
+  "martinsville": {
+   "name": "Martinsville",
+   "county": "Morgan County",
+   "p26": 305100,
+   "p25": 287065,
+   "s26": 377,
+   "s25": 373,
+   "d26": 17,
+   "d25": 21,
+   "pl": 98.4,
+   "area": "martinsville.html"
+  },
+  "camby": {
+   "name": "Camby",
+   "county": "Marion and Morgan counties",
+   "p26": 282500,
+   "p25": 289900,
+   "s26": 215,
+   "s25": 205,
+   "d26": 31,
+   "d25": 24,
+   "pl": 99.3,
+   "area": "areas.html"
+  }
+ }
+}

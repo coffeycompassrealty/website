@@ -459,3 +459,16 @@ section.lst{padding:28px 0 90px}
 .pod-band h2{color:#fff}
 .pod-band .sub{color:#cfd2d6}
 @media (max-width:760px){.pod-links .btn{width:100%;justify-content:center}}
+
+/* Recognition */
+.honors{padding:80px 0}
+.honors h2{font-size:42px}
+.honor-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:44px;border-top:1px solid var(--line)}
+.honor{padding:30px 26px 10px 0;border-right:1px solid var(--line);margin-right:26px}
+.honor:last-child{border-right:0;margin-right:0}
+.honor .yr{font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:var(--red)}
+.honor .t{font-family:var(--serif);font-size:26px;line-height:1.15;margin:12px 0 10px}
+.honor .d{color:var(--muted);font-size:14px}
+.honor .d a{color:var(--ink);border-bottom:1px solid var(--red);text-decoration:none}
+@media (max-width:1000px){.honor-grid{grid-template-columns:1fr 1fr}.honor:nth-child(2){border-right:0;margin-right:0}}
+@media (max-width:760px){.honors h2{font-size:32px}.honor-grid{grid-template-columns:1fr}.honor{border-right:0;margin-right:0;border-bottom:1px solid var(--line);padding-bottom:22px}}

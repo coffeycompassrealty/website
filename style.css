@@ -273,6 +273,8 @@ footer .legal{border-top:1px solid rgba(255,255,255,.1);margin-top:60px;padding-
 .sold-card.has-photo{padding-top:0;overflow:hidden}
 .sold-card .photo{margin:0 -30px 24px;aspect-ratio:4/3;background:var(--cream);overflow:hidden}
 .sold-card .photo img{width:100%;height:100%;object-fit:cover}
+.sold-card .photo.buyer-side{display:flex;align-items:center;justify-content:center;background:var(--cream);text-align:center}
+.sold-card .photo.buyer-side span{font-family:var(--serif);font-size:22px;color:var(--ink-2);padding:0 24px}
 .sold-card .photo + .tag{position:relative}
 .listing-card.has-photo{padding-top:0;overflow:hidden}
 .listing-card .photo{margin:0 -26px 22px;aspect-ratio:4/3;background:var(--cream);overflow:hidden}

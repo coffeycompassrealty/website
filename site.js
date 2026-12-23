@@ -65,6 +65,10 @@
       var btn = f.querySelector('button'); btn.disabled = true; btn.textContent = 'Sending...';
       fetch(HOOK, { method: 'POST', mode: 'no-cors', body: new URLSearchParams(fd) })
         .then(function () {
+          if (f.getAttribute('data-source') === 'seminar') {
+            f.innerHTML = '<h3>You\'re registered.</h3><p class="form-sub">See you Thursday, January 21 at 6:30 PM at 350 E High St, Mooresville. We\'ll send a reminder before the seminar. Questions? Call or text Mark at <a href="tel:13174009258">317-400-9258</a>.</p>';
+            return;
+          }
           f.innerHTML = '<h3>Thank you.</h3><p class="form-sub">We got it. Mark or Patsy will be in touch shortly, usually the same day. If it\'s urgent, call or text Mark at <a href="tel:13174009258">317-400-9258</a>.</p>';
         })
         .catch(function () {
